@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "displayDate": "2026-11-28",
-  "testMode": true,
+  "testMode": false,
   "phoneNumbers": [
     "0531048116",
     "0505121555"
