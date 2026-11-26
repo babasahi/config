@@ -1,4 +1,10 @@
-[
-  "0555726723",
-  "505121555" 
-]
+{
+  "enabled": true,
+  "displayDate": "2026-11-28",
+  "testMode": true,
+  "phoneNumbers": [
+    "0531048116"
+
+  ]
+}
+
